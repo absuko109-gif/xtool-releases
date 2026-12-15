@@ -1,7 +1,7 @@
 {
-    "released_at":  "2026-12-15T23:49:38Z",
+    "released_at":  "2026-12-15T23:59:19Z",
     "release_url":  "https://github.com/absuko109-gif/xtool/releases/tag/v0.4.0",
-    "download_url":  "https://github.com/absuko109-gif/xtool/releases/download/v0.4.0/Xtool-win-x64-0.4.0.zip",
+    "download_url":  "https://github.com/absuko109-gif/xtool/releases/download/v0.4.0/Xtool-Setup-0.4.0.exe",
     "version":  "0.4.0",
-    "notes":  "curl_cffi chrome124 for all sidecars (fixes combo-mode media upload) / public update feed / taskbar icon lock"
+    "notes":  "Installer only (NSIS). curl_cffi chrome124 fixes combo-mode media upload"
 }
