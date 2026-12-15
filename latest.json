@@ -1,0 +1,7 @@
+{
+    "released_at":  "2026-12-15T23:47:22Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool/releases/tag/v0.3.0",
+    "download_url":  "https://github.com/absuko109-gif/xtool/releases/download/v0.3.0/Xtool-win-x64-0.3.0.zip",
+    "version":  "0.3.0",
+    "notes":  "ct0 warm-up + combo mode addPreset fix + app icon + update banner + curl_cffi impersonate"
+}
