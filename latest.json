@@ -1,7 +1,7 @@
 {
-    "released_at":  "2026-12-15T23:47:22Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool/releases/tag/v0.3.0",
-    "download_url":  "https://github.com/absuko109-gif/xtool/releases/download/v0.3.0/Xtool-win-x64-0.3.0.zip",
-    "version":  "0.3.0",
-    "notes":  "ct0 warm-up + combo mode addPreset fix + app icon + update banner + curl_cffi impersonate"
+    "released_at":  "2026-12-15T23:49:38Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool/releases/tag/v0.4.0",
+    "download_url":  "https://github.com/absuko109-gif/xtool/releases/download/v0.4.0/Xtool-win-x64-0.4.0.zip",
+    "version":  "0.4.0",
+    "notes":  "curl_cffi chrome124 for all sidecars (fixes combo-mode media upload) / public update feed / taskbar icon lock"
 }
