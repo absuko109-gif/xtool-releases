@@ -1,11 +1,14 @@
 {
-  "version": "0.7.0",
-  "released_at": "2026-12-16T20:44:48+09:00",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.7.0",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.7.0/Xtool-Setup-0.7.0.exe",
+  "version": "0.8.0",
+  "released_at": "2026-12-16T21:10:14+09:00",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.8.0",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.8.0/Xtool-Setup-0.8.0.exe",
   "notes": [
-    "DASH → ログイン で専用ログインタブへ遷移 (タブバーには非表示)",
-    "読み込んだアカウントを一括ログイン、進捗はタブ内に表示",
-    "POST LOG にクリック可能な URL + コピーボタン"
+    "LOGIN タブに貼り付け追加 UI (ペーストして追加 + 一括ログイン)",
+    "MEMO タブを左レールに追加 (コピー可能なテキスト保存)",
+    "プロフィール編集専用タブ (どれが失敗したか表示)",
+    "プリセット Export / Import (.xtpreset)",
+    "グループ一括 DM / サムネ取得 / 参加リクエスト承認 (BETA)",
+    "アカウントバーのフォルダ行の当たり判定を拡大"
   ]
 }
