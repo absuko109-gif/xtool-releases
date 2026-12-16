@@ -1,14 +1,11 @@
 {
-  "version": "0.8.0",
-  "released_at": "2026-12-16T21:10:14+09:00",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.8.0",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.8.0/Xtool-Setup-0.8.0.exe",
+  "version": "0.9.0",
+  "released_at": "2026-12-16T23:58:13+09:00",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.0",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.0/Xtool-Setup-0.9.0.exe",
   "notes": [
-    "LOGIN タブに貼り付け追加 UI (ペーストして追加 + 一括ログイン)",
-    "MEMO タブを左レールに追加 (コピー可能なテキスト保存)",
-    "プロフィール編集専用タブ (どれが失敗したか表示)",
-    "プリセット Export / Import (.xtpreset)",
-    "グループ一括 DM / サムネ取得 / 参加リクエスト承認 (BETA)",
-    "アカウントバーのフォルダ行の当たり判定を拡大"
+    "MAKE タブにモバイル UA (Android) トグル追加",
+    "Chrome 158 Mobile / Pixel 8 を CDP で完璧に再現 (UA + client hints + viewport + touch)",
+    "起動ごとに新規 Chrome プロファイル (古い profile は自動削除)"
   ]
 }
