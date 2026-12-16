@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "released_at": "2026-12-16T23:58:13+09:00",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.0",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.0/Xtool-Setup-0.9.0.exe",
+  "version": "0.9.1",
+  "released_at": "2026-12-17T00:32:16+09:00",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.1",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.1/Xtool-Setup-0.9.1.exe",
   "notes": [
-    "MAKE タブにモバイル UA (Android) トグル追加",
-    "Chrome 158 Mobile / Pixel 8 を CDP で完璧に再現 (UA + client hints + viewport + touch)",
-    "起動ごとに新規 Chrome プロファイル (古い profile は自動削除)"
+    "一括投稿: 失敗垢だけやり直すボタン追加",
+    "IMAP: 迷惑メール / Spam / すべてのメール も自動スキャン",
+    "IMAP: X 以外の送信元から来た 6 桁コードは拾わない (厳密判定)"
   ]
 }
