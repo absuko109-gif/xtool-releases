@@ -1,7 +1,7 @@
 {
-    "released_at":  "2026-12-16T00:25:38Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool/releases/tag/v0.6.0",
-    "download_url":  "https://github.com/absuko109-gif/xtool/releases/download/v0.6.0/Xtool-Setup-0.6.0.exe",
-    "version":  "0.6.0",
-    "notes":  "Account recovery from xtool-new / proxy retry on 522 / readable error rows"
+    "released_at":  "2026-12-16T00:51:03Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool/releases/tag/v0.6.1",
+    "download_url":  "https://github.com/absuko109-gif/xtool/releases/download/v0.6.1/Xtool-Setup-0.6.1.exe",
+    "version":  "0.6.1",
+    "notes":  "asarUnpack python sidecars — fixes \u0027no parseable JSON\u0027 on installed builds"
 }
