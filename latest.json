@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.4",
-    "released_at":  "2026-12-17T01:08:42Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.4",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.4/Xtool-Setup-0.9.4.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.4/Xtool-Setup-0.9.4.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.4/Xtool-Setup-0.9.4.exe",
-    "notes":  "Space 音声注入: ループ強制 + 自分でホスト運用に仕様変更 + MP3 対応明記"
+    "version":  "0.9.5",
+    "released_at":  "2026-12-17T01:23:09Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.5",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.5/Xtool-Setup-0.9.5.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.5/Xtool-Setup-0.9.5.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.5/Xtool-Setup-0.9.5.exe",
+    "notes":  "Space: twifork + aiortc で API ホスト モード追加 (ブラウザ不要で Space を建てて音声 publish、常時ループ)"
 }
