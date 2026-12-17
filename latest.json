@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.25",
-    "released_at":  "2026-12-17T06:38:13Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.25",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.25/Xtool-Setup-0.9.25.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.25/Xtool-Setup-0.9.25.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.25/Xtool-Setup-0.9.25.exe",
-    "notes":  "グループ設定 headers 修正 + 一覧から削除"
+    "version":  "0.9.26",
+    "released_at":  "2026-12-17T06:49:38Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.26",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.26/Xtool-Setup-0.9.26.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.26/Xtool-Setup-0.9.26.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.26/Xtool-Setup-0.9.26.exe",
+    "notes":  "グループ設定を GraphQL mutation に全面移行"
 }
