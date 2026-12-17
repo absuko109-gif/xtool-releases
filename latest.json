@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.23",
-    "released_at":  "2026-12-17T05:55:20Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.23",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.23/Xtool-Setup-0.9.23.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.23/Xtool-Setup-0.9.23.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.23/Xtool-Setup-0.9.23.exe",
-    "notes":  "一括操作パネル再設計 / バージョン表示 / imp生数字 / グループ設定"
+    "version":  "0.9.24",
+    "released_at":  "2026-12-17T06:05:24Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.24",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.24/Xtool-Setup-0.9.24.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.24/Xtool-Setup-0.9.24.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.24/Xtool-Setup-0.9.24.exe",
+    "notes":  "グループ作成後UI即反映 / デフォルト設定適用ボタン"
 }
