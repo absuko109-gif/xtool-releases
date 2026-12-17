@@ -1,7 +1,9 @@
 {
-    "released_at":  "2026-12-17T01:07:48Z",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.4/Xtool-Setup-0.9.4.exe",
     "version":  "0.9.4",
+    "released_at":  "2026-12-17T01:08:42Z",
     "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.4",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.4/Xtool-Setup-0.9.4.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.4/Xtool-Setup-0.9.4.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.4/Xtool-Setup-0.9.4.exe",
     "notes":  "Space 音声注入: ループ強制 + 自分でホスト運用に仕様変更 + MP3 対応明記"
 }
