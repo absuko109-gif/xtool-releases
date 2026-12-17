@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.8",
-    "released_at":  "2026-12-17T01:54:15Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.8",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.8/Xtool-Setup-0.9.8.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.8/Xtool-Setup-0.9.8.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.8/Xtool-Setup-0.9.8.exe",
-    "notes":  "Space: 複数メディア/複数投稿文プール (ランダム選択) / 一括投稿: 固定文章モード / アカウントバーの LIVE リング"
+    "version":  "0.9.9",
+    "released_at":  "2026-12-17T02:31:12Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.9",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.9/Xtool-Setup-0.9.9.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.9/Xtool-Setup-0.9.9.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.9/Xtool-Setup-0.9.9.exe",
+    "notes":  "POST 一括: 指定文モード ({name} 置換対応) / アカウントバー限定 / フォルダ・直接選択を撤去"
 }
