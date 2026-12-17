@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.27",
-    "released_at":  "2026-12-17T07:04:39Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.27",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.27/Xtool-Setup-0.9.27.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.27/Xtool-Setup-0.9.27.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.27/Xtool-Setup-0.9.27.exe",
-    "notes":  "xchat 対応 / 設定永続化 / アイコン変更"
+    "version":  "0.9.28",
+    "released_at":  "2026-12-17T07:10:07Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.28",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.28/Xtool-Setup-0.9.28.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.28/Xtool-Setup-0.9.28.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.28/Xtool-Setup-0.9.28.exe",
+    "notes":  "admin_user_ids 追加 (xchat 作成成功)"
 }
