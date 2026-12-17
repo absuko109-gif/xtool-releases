@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.21",
-    "released_at":  "2026-12-17T05:37:01Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.21",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.21/Xtool-Setup-0.9.21.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.21/Xtool-Setup-0.9.21.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.21/Xtool-Setup-0.9.21.exe",
-    "notes":  "グループ作成 code 349 自動リトライ"
+    "version":  "0.9.22",
+    "released_at":  "2026-12-17T05:49:24Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.22",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.22/Xtool-Setup-0.9.22.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.22/Xtool-Setup-0.9.22.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.22/Xtool-Setup-0.9.22.exe",
+    "notes":  "グループタブUI整理 + デフォルト3項目常時適用"
 }
