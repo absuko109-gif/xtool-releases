@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.37",
-    "released_at":  "2026-12-17T08:54:30Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.37",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.37/Xtool-Setup-0.9.37.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.37/Xtool-Setup-0.9.37.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.37/Xtool-Setup-0.9.37.exe",
-    "notes":  "記録モード"
+    "version":  "0.9.38",
+    "released_at":  "2026-12-17T09:06:49Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.38",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.38/Xtool-Setup-0.9.38.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.38/Xtool-Setup-0.9.38.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.38/Xtool-Setup-0.9.38.exe",
+    "notes":  "shadow DOM 録画対応"
 }
