@@ -1,6 +1,6 @@
 ﻿{
-    "released_at":  "2026-12-17T23:47:12Z",
-    "url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.54/Xtool-Setup-0.9.54.exe",
-    "version":  "0.9.54",
-    "notes":  "Avatar fix, headless login, bulk login UI, profile edit v2"
+    "released_at":  "2026-12-18T01:32:45Z",
+    "url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.60/Xtool-Setup-0.9.60.exe",
+    "version":  "0.9.60",
+    "notes":  "KEY_BYTE workaround, ALT text, multi webhooks, avatar reflection fix"
 }
