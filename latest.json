@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.13",
-    "released_at":  "2026-12-17T04:19:41Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.13",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.13/Xtool-Setup-0.9.13.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.13/Xtool-Setup-0.9.13.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.13/Xtool-Setup-0.9.13.exe",
-    "notes":  "アカウントバー一括操作パネル / クリック=毎回トグル / POST 指定文 固定 + テンプレ保存 / Space 状態の永続化"
+    "version":  "0.9.14",
+    "released_at":  "2026-12-17T04:38:46Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.14",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.14/Xtool-Setup-0.9.14.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.14/Xtool-Setup-0.9.14.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.14/Xtool-Setup-0.9.14.exe",
+    "notes":  "SPACE accbar選択取り込み / X DM グループ API 作成 + 一括発行 / 指定テキスト一斉送信 / 参加リク承認 (自動/手動)"
 }
