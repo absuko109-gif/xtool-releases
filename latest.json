@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.31",
-    "released_at":  "2026-12-17T07:39:21Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.31",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.31/Xtool-Setup-0.9.31.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.31/Xtool-Setup-0.9.31.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.31/Xtool-Setup-0.9.31.exe",
-    "notes":  "変数学習方式 (WEB タブで 1 度操作)"
+    "version":  "0.9.32",
+    "released_at":  "2026-12-17T07:51:09Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.32",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.32/Xtool-Setup-0.9.32.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.32/Xtool-Setup-0.9.32.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.32/Xtool-Setup-0.9.32.exe",
+    "notes":  "WEB で設定 ボタン + xchat 制約を明記"
 }
