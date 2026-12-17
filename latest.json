@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.26",
-    "released_at":  "2026-12-17T06:49:38Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.26",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.26/Xtool-Setup-0.9.26.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.26/Xtool-Setup-0.9.26.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.26/Xtool-Setup-0.9.26.exe",
-    "notes":  "グループ設定を GraphQL mutation に全面移行"
+    "version":  "0.9.27",
+    "released_at":  "2026-12-17T07:04:39Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.27",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.27/Xtool-Setup-0.9.27.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.27/Xtool-Setup-0.9.27.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.27/Xtool-Setup-0.9.27.exe",
+    "notes":  "xchat 対応 / 設定永続化 / アイコン変更"
 }
