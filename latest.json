@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.6",
-    "released_at":  "2026-12-17T01:31:47Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.6",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.6/Xtool-Setup-0.9.6.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.6/Xtool-Setup-0.9.6.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.6/Xtool-Setup-0.9.6.exe",
-    "notes":  "Space API ホスト: 一括開始 / 配信時間指定 (最長24h) / 終了時 Space 共有ツイート自動削除"
+    "version":  "0.9.7",
+    "released_at":  "2026-12-17T01:42:53Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.7",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.7/Xtool-Setup-0.9.7.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.7/Xtool-Setup-0.9.7.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.7/Xtool-Setup-0.9.7.exe",
+    "notes":  "Space 投稿自動作成 + 複数バグ修正 (aiortc Proactor / cookie を stdin 経由 / 並列停止 / ログ膨張防止)"
 }
