@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.16",
-    "released_at":  "2026-12-17T04:50:37Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.16",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.16/Xtool-Setup-0.9.16.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.16/Xtool-Setup-0.9.16.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.16/Xtool-Setup-0.9.16.exe",
-    "notes":  "X グループタブに簡単作成 + 一括発行 + 一斉送信 + 参加リク承認 (絵文字除去)"
+    "version":  "0.9.17",
+    "released_at":  "2026-12-17T04:58:15Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.17",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.17/Xtool-Setup-0.9.17.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.17/Xtool-Setup-0.9.17.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.17/Xtool-Setup-0.9.17.exe",
+    "notes":  "グループアイコン自動 / 固定ボタンのモーダル化"
 }
