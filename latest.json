@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.19",
-    "released_at":  "2026-12-17T05:24:29Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.19",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.19/Xtool-Setup-0.9.19.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.19/Xtool-Setup-0.9.19.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.19/Xtool-Setup-0.9.19.exe",
-    "notes":  "グループ作成: 初回メッセージ不要 (裏で送信→即削除)"
+    "version":  "0.9.20",
+    "released_at":  "2026-12-17T05:31:29Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.20",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.20/Xtool-Setup-0.9.20.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.20/Xtool-Setup-0.9.20.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.20/Xtool-Setup-0.9.20.exe",
+    "notes":  "操作タブUI修正 / 再取得ボタン / 固定ツイートリトライ"
 }
