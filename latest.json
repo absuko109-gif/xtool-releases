@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.9",
-    "released_at":  "2026-12-17T02:31:12Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.9",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.9/Xtool-Setup-0.9.9.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.9/Xtool-Setup-0.9.9.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.9/Xtool-Setup-0.9.9.exe",
-    "notes":  "POST 一括: 指定文モード ({name} 置換対応) / アカウントバー限定 / フォルダ・直接選択を撤去"
+    "version":  "0.9.10",
+    "released_at":  "2026-12-17T02:41:40Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.10",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.10/Xtool-Setup-0.9.10.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.10/Xtool-Setup-0.9.10.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.10/Xtool-Setup-0.9.10.exe",
+    "notes":  "POST 一括: 並列 5 で投稿 (同時 5 アカウント)"
 }
