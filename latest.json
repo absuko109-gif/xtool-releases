@@ -1,10 +1,10 @@
 {
-    "version":  "0.9.39",
-    "released_at":  "2026-12-17T09:19:28Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.39",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.39/Xtool-Setup-0.9.39.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.39/Xtool-Setup-0.9.39.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.39/Xtool-Setup-0.9.39.exe",
+    "version":  "0.9.40",
+    "released_at":  "2026-12-17T09:28:46Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.40",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.40/Xtool-Setup-0.9.40.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.40/Xtool-Setup-0.9.40.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.40/Xtool-Setup-0.9.40.exe",
     "maker_installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.39/XtoolMaker-Setup-0.1.0.exe",
-    "notes":  "XtoolMaker companion + import button"
+    "notes":  "shadow DOM piercing + 実セレクタ"
 }
