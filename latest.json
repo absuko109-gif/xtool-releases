@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.34",
-    "released_at":  "2026-12-17T08:30:54Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.34",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.34/Xtool-Setup-0.9.34.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.34/Xtool-Setup-0.9.34.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.34/Xtool-Setup-0.9.34.exe",
-    "notes":  "bundle 修正 + ログ永続化"
+    "version":  "0.9.35",
+    "released_at":  "2026-12-17T08:39:03Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.35",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.35/Xtool-Setup-0.9.35.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.35/Xtool-Setup-0.9.35.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.35/Xtool-Setup-0.9.35.exe",
+    "notes":  "JP UI 全面対応"
 }
