@@ -1,9 +1,10 @@
 {
-    "version":  "0.9.38",
-    "released_at":  "2026-12-17T09:06:49Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.38",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.38/Xtool-Setup-0.9.38.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.38/Xtool-Setup-0.9.38.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.38/Xtool-Setup-0.9.38.exe",
-    "notes":  "shadow DOM 録画対応"
+    "version":  "0.9.39",
+    "released_at":  "2026-12-17T09:19:28Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.39",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.39/Xtool-Setup-0.9.39.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.39/Xtool-Setup-0.9.39.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.39/Xtool-Setup-0.9.39.exe",
+    "maker_installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.39/XtoolMaker-Setup-0.1.0.exe",
+    "notes":  "XtoolMaker companion + import button"
 }
