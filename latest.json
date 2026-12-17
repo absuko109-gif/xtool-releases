@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.11",
-    "released_at":  "2026-12-17T02:49:43Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.11",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.11/Xtool-Setup-0.9.11.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.11/Xtool-Setup-0.9.11.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.11/Xtool-Setup-0.9.11.exe",
-    "notes":  "Discord webhook 共通設定に一本化 / AUTO タブ内に実行ログパネル / proxy 失敗時は別ポートで最大 2 回リトライ / 凍結・ロック即時反映"
+    "version":  "0.9.12",
+    "released_at":  "2026-12-17T03:03:31Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.12",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.12/Xtool-Setup-0.9.12.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.12/Xtool-Setup-0.9.12.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.12/Xtool-Setup-0.9.12.exe",
+    "notes":  "データ保護: アカウント 0 件上書き拒否 + 日次自動バックアップ (30日) / 0 件時に復元バナー"
 }
