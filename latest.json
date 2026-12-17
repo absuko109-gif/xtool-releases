@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.12",
-    "released_at":  "2026-12-17T03:03:31Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.12",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.12/Xtool-Setup-0.9.12.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.12/Xtool-Setup-0.9.12.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.12/Xtool-Setup-0.9.12.exe",
-    "notes":  "データ保護: アカウント 0 件上書き拒否 + 日次自動バックアップ (30日) / 0 件時に復元バナー"
+    "version":  "0.9.13",
+    "released_at":  "2026-12-17T04:19:41Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.13",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.13/Xtool-Setup-0.9.13.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.13/Xtool-Setup-0.9.13.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.13/Xtool-Setup-0.9.13.exe",
+    "notes":  "アカウントバー一括操作パネル / クリック=毎回トグル / POST 指定文 固定 + テンプレ保存 / Space 状態の永続化"
 }
