@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.20",
-    "released_at":  "2026-12-17T05:31:29Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.20",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.20/Xtool-Setup-0.9.20.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.20/Xtool-Setup-0.9.20.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.20/Xtool-Setup-0.9.20.exe",
-    "notes":  "操作タブUI修正 / 再取得ボタン / 固定ツイートリトライ"
+    "version":  "0.9.21",
+    "released_at":  "2026-12-17T05:37:01Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.21",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.21/Xtool-Setup-0.9.21.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.21/Xtool-Setup-0.9.21.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.21/Xtool-Setup-0.9.21.exe",
+    "notes":  "グループ作成 code 349 自動リトライ"
 }
