@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.32",
-    "released_at":  "2026-12-17T07:51:09Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.32",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.32/Xtool-Setup-0.9.32.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.32/Xtool-Setup-0.9.32.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.32/Xtool-Setup-0.9.32.exe",
-    "notes":  "WEB で設定 ボタン + xchat 制約を明記"
+    "version":  "0.9.33",
+    "released_at":  "2026-12-17T08:00:11Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.33",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.33/Xtool-Setup-0.9.33.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.33/Xtool-Setup-0.9.33.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.33/Xtool-Setup-0.9.33.exe",
+    "notes":  "ブラウザ自動作成 (CDP 9 ステップ)"
 }
