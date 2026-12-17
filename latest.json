@@ -1,9 +1,9 @@
 {
-    "version":  "0.9.17",
-    "released_at":  "2026-12-17T04:58:15Z",
-    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.17",
-    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.17/Xtool-Setup-0.9.17.exe",
-    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.17/Xtool-Setup-0.9.17.exe",
-    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.17/Xtool-Setup-0.9.17.exe",
-    "notes":  "グループアイコン自動 / 固定ボタンのモーダル化"
+    "version":  "0.9.18",
+    "released_at":  "2026-12-17T05:17:29Z",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.18",
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.18/Xtool-Setup-0.9.18.exe",
+    "installer_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.18/Xtool-Setup-0.9.18.exe",
+    "installer":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.18/Xtool-Setup-0.9.18.exe",
+    "notes":  "グループ作成の詳細ログ / 固定ツイート (pin_tweet)"
 }
