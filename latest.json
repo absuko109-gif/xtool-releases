@@ -1,6 +1,7 @@
 {
-    "released_at":  "2026-12-20T05:10:00Z",
-    "url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.131/Xtool-Setup-0.9.131.exe",
-    "version":  "0.9.131",
-    "notes":  "proxy dict coercion + ct0 warm-up"
+  "version": "0.9.133",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.133/Xtool-Setup-0.9.133.exe",
+  "sha512": "6f5fdabcd70e534355c7a69936e8a8d8e2b6229595cbe14212063e02befd7e7e65ccfb725635d6ead7789dec164f477f5d54e8943547a9e8f339a461b2d26824",
+  "size": 82782441,
+  "releaseDate": "2026-12-20T07:23:44Z"
 }
