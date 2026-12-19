@@ -1,6 +1,6 @@
-﻿{
-    "released_at":  "2026-12-18T02:47:40Z",
-    "url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.63/Xtool-Setup-0.9.63.exe",
-    "version":  "0.9.63",
-    "notes":  "twifork 2.5.0 overlay + 誤 凍結 判定修正"
+{
+    "released_at":  "2026-12-20T05:10:00Z",
+    "url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.131/Xtool-Setup-0.9.131.exe",
+    "version":  "0.9.131",
+    "notes":  "proxy dict coercion + ct0 warm-up"
 }
