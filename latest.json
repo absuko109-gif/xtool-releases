@@ -1,10 +1,10 @@
 {
-  "version": "0.9.134",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.134",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.134/Xtool-Setup-0.9.134.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.134/Xtool-Setup-0.9.134.exe",
-  "sha512": "d360628ef7e327f597d0bfafc1272a4f8d737148b8bba3dd4a9ceb4044068a90fc5356c6d6b5a1056b7709b40c6fd609ab491d03539eea2e9bfc2552abdf1176",
-  "size": 75343596,
-  "releaseDate": "2026-12-20T10:05:36Z",
-  "notes": "226 完全対策 + 速度改善: tid init が失敗したら即諦める。retry の warm-up / reset 削除。"
+  "version": "0.9.135",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.135",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.135/Xtool-Setup-0.9.135.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.135/Xtool-Setup-0.9.135.exe",
+  "sha512": "c625af41b54adb7cbfa792b8fe453667d2ebfbe8b05b35ddc43e1ad8ee482d44162b654422c2bdae3057e920712469f0a3bac2025fce54d22febbd2f93d116f8",
+  "size": 75344313,
+  "releaseDate": "2026-12-20T10:22:49Z",
+  "notes": "グループ作成の Next ボタン修正 + 更新 URL 404 修正"
 }
