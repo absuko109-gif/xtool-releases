@@ -1,10 +1,10 @@
 {
-  "version": "0.9.142",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.142",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.142/Xtool-Setup-0.9.142.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.142/Xtool-Setup-0.9.142.exe",
-  "sha512": "5f4c05ed1a15e9c9746f2b383d92149d14bf16255f2f87bf7cf50d143ea53e4a186be17cda900cf791ab27e0e584f4797666c2ae03ffc9f938c4598b6a1b9015",
-  "size": 75346000,
-  "releaseDate": "2026-12-20T13:07:42Z",
-  "notes": "xGroups race-fix + アカウントバー選択 + ブラウザ表示トグル"
+  "version": "0.9.144",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.144",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.144/Xtool-Setup-0.9.144.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.144/Xtool-Setup-0.9.144.exe",
+  "sha512": "656a17d0b0c7469fe1d4554b451a7c770e5bec62b4944efbffd55195c0c7b77c3702ec9c75319c05667b22b4a14fb86d21b0c76cf85cddc2b1454aa7b7610d04",
+  "size": 75346673,
+  "releaseDate": "2026-12-20T15:30:12Z",
+  "notes": "twid 合成で 226 真因修正"
 }
