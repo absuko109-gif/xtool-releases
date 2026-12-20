@@ -1,10 +1,10 @@
 {
-  "version": "0.9.144",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.144",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.144/Xtool-Setup-0.9.144.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.144/Xtool-Setup-0.9.144.exe",
-  "sha512": "656a17d0b0c7469fe1d4554b451a7c770e5bec62b4944efbffd55195c0c7b77c3702ec9c75319c05667b22b4a14fb86d21b0c76cf85cddc2b1454aa7b7610d04",
-  "size": 75346673,
-  "releaseDate": "2026-12-20T15:30:12Z",
-  "notes": "twid 合成で 226 真因修正"
+  "version": "0.9.146",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.146",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.146/Xtool-Setup-0.9.146.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.146/Xtool-Setup-0.9.146.exe",
+  "sha512": "95bac03167e6530c24d41820c026728d053e771b2e0723de207d32a2248b7d91c86f10f04bb295d75b88550909ee949913a03d954085c0ad8477f8db6b1e732f",
+  "size": 75348348,
+  "releaseDate": "2026-12-20T15:59:16Z",
+  "notes": "参加承認ボタン + DM全員許可API + DMリンクコピー"
 }
