@@ -1,10 +1,10 @@
 {
-  "version": "0.9.153",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.153",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.153/Xtool-Setup-0.9.153.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.153/Xtool-Setup-0.9.153.exe",
-  "sha512": "90cd9209d8f666b06efee3e0f147fc600adc462fc628ef314aa533f3c0ba0bbc2df3e660859acbe8918c1aac24e0cebc31e83519f960d4bdf19beec7fd71b698",
-  "size": 75355610,
-  "releaseDate": "2026-12-20T17:22:27Z",
-  "notes": "承認UI強化 + ライブログ + ゴースト垢パージ"
+  "version": "0.9.154",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.154",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.154/Xtool-Setup-0.9.154.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.154/Xtool-Setup-0.9.154.exe",
+  "sha512": "11b679c4e34e0cf293fca46f5b091e45ba95b750242b0d5b633daf2f554f83ff5df01694c8e8894173b0b9f0b7b5d5710c504d4d2162c5d90288b17198254992",
+  "size": 75356007,
+  "releaseDate": "2026-12-20T22:52:49Z",
+  "notes": "Discord chunk 20s pacing"
 }
