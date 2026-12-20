@@ -1,10 +1,10 @@
 {
-  "version": "0.9.164",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.164",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.164/Xtool-Setup-0.9.164.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.164/Xtool-Setup-0.9.164.exe",
-  "sha512": "252f7d00fd760df434c013920d5dfbf17684aabe1eff85f7e92e2ce0b19ec7257ce9c42632076812f35242fbd3622540103165b6d796a1405c0cc5c8314d7c26",
-  "size": 75363535,
-  "releaseDate": "2026-12-21T01:07:49Z",
-  "notes": "GL always via proxy"
+  "version": "0.9.165",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.165",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.165/Xtool-Setup-0.9.165.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.165/Xtool-Setup-0.9.165.exe",
+  "sha512": "96a64dfcd0f27ada9ffd896f69cb6b03ae83818e8c31ee2f8027a033cb812ad966a2881b5da7d0640e1679db4153fb95c4129a125c0bd0e2b725a310ae47d8f6",
+  "size": 75363135,
+  "releaseDate": "2026-12-21T01:15:26Z",
+  "notes": "priority-tier composer detection"
 }
