@@ -1,10 +1,10 @@
 {
-  "version": "0.9.141",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.141",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.141/Xtool-Setup-0.9.141.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.141/Xtool-Setup-0.9.141.exe",
-  "sha512": "cbf2eb42a4929db2a987ff4e45a9f23b3fe22827b4c7e4c31f4deba774ed5611ad38ee8fae7a9a70a94ff8b0887b57d6408849a1a7900288d80d9e8cfeb3b5e1",
-  "size": 75345270,
-  "releaseDate": "2026-12-20T12:06:26Z",
-  "notes": "autopost 停止曜日 UI ボタン化"
+  "version": "0.9.142",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.142",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.142/Xtool-Setup-0.9.142.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.142/Xtool-Setup-0.9.142.exe",
+  "sha512": "5f4c05ed1a15e9c9746f2b383d92149d14bf16255f2f87bf7cf50d143ea53e4a186be17cda900cf791ab27e0e584f4797666c2ae03ffc9f938c4598b6a1b9015",
+  "size": 75346000,
+  "releaseDate": "2026-12-20T13:07:42Z",
+  "notes": "xGroups race-fix + アカウントバー選択 + ブラウザ表示トグル"
 }
