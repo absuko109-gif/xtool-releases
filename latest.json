@@ -1,10 +1,10 @@
 {
-  "version": "0.9.159",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.159",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.159/Xtool-Setup-0.9.159.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.159/Xtool-Setup-0.9.159.exe",
-  "sha512": "a8eb735f816f471d7d373741fc6e9342a9bd6831ee97ff13607c04f3cd38a38bf1bf457b64d2a60b70d0848e7f519c53f6d53caecc711965db92b10430ef8945",
-  "size": 75362982,
-  "releaseDate": "2026-12-21T00:02:40Z",
-  "notes": "GL UI automation + unified folder-grouped picker + visible browser"
+  "version": "0.9.160",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.160",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.160/Xtool-Setup-0.9.160.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.160/Xtool-Setup-0.9.160.exe",
+  "sha512": "9b81600f213153a0addbdba2977dcb43c89c8090a394a6f37e1d823f87f866bd73de6c883c4bef0f618b43a6e25d672f55400a2dd59bf1b53b5d1337fd0cc80a",
+  "size": 75362202,
+  "releaseDate": "2026-12-21T00:09:18Z",
+  "notes": "GL composer detection"
 }
