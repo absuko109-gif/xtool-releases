@@ -1,10 +1,10 @@
 {
-  "version": "0.9.172",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.172",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.172/Xtool-Setup-0.9.172.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.172/Xtool-Setup-0.9.172.exe",
-  "sha512": "2eade603821aad7b2a59059505637d1ba7a04b13b86a2c6835a7daaa69df92f3164c478538f45824705a4aa49711eda128e2be8dee5195d8618137746c2a3c7a",
-  "size": 75366393,
-  "releaseDate": "2026-12-21T03:41:37Z",
-  "notes": "badge-driven approve-skip"
+  "version": "0.9.173",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.173",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.173/Xtool-Setup-0.9.173.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.173/Xtool-Setup-0.9.173.exe",
+  "sha512": "44ec2474bf88781a233a112cd752317fee67418caaa6c9d58bd02233affa0964729dbdebb5f78c95f526623352cc38f14dadb98fa35884bcc5c6309bd9d03bdb",
+  "size": 75368927,
+  "releaseDate": "2026-12-21T04:00:28Z",
+  "notes": "subpage scroll+scan retry"
 }
