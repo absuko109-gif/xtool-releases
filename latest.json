@@ -1,10 +1,10 @@
 {
-  "version": "0.9.163",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.163",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.163/Xtool-Setup-0.9.163.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.163/Xtool-Setup-0.9.163.exe",
-  "sha512": "13c759b661192187a4e644649c770b21a387a811a544e0ed1446fc29979d247d77d0db4921c5e3fe7bf7b3792e81e54fdf5a3c6a0cc3fffdcf169d07bf4415dd",
-  "size": 75363119,
-  "releaseDate": "2026-12-21T01:04:14Z",
-  "notes": "in-page synth paste"
+  "version": "0.9.164",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.164",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.164/Xtool-Setup-0.9.164.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.164/Xtool-Setup-0.9.164.exe",
+  "sha512": "252f7d00fd760df434c013920d5dfbf17684aabe1eff85f7e92e2ce0b19ec7257ce9c42632076812f35242fbd3622540103165b6d796a1405c0cc5c8314d7c26",
+  "size": 75363535,
+  "releaseDate": "2026-12-21T01:07:49Z",
+  "notes": "GL always via proxy"
 }
