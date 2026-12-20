@@ -1,10 +1,10 @@
 {
-  "version": "0.9.139",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.139",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.139/Xtool-Setup-0.9.139.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.139/Xtool-Setup-0.9.139.exe",
-  "sha512": "ba957826a793eace8a0c6a7c069391a07ec71d39f069162be67c40080ef030e4a7ce0a664cc4569083f452fe4e58ff22651de520b426afb12acb5c6ee8836647",
-  "size": 75343847,
-  "releaseDate": "2026-12-20T11:29:10Z",
-  "notes": "Anyone can send messages トグル OFF 対応"
+  "version": "0.9.140",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.140",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.140/Xtool-Setup-0.9.140.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.140/Xtool-Setup-0.9.140.exe",
+  "sha512": "238ad9c65dd9f22fdfe1dff606d351ff53e7865bf1c9b744486a130f6134546c8e61d77890957546938f5a6c9e6a20cc51d90508c5c6a1585f545917ae933ea7",
+  "size": 75344279,
+  "releaseDate": "2026-12-20T11:43:08Z",
+  "notes": "passcode detect 15s + autopost 今すぐ実行"
 }
