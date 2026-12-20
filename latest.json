@@ -1,10 +1,10 @@
 {
-  "version": "0.9.140",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.140",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.140/Xtool-Setup-0.9.140.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.140/Xtool-Setup-0.9.140.exe",
-  "sha512": "238ad9c65dd9f22fdfe1dff606d351ff53e7865bf1c9b744486a130f6134546c8e61d77890957546938f5a6c9e6a20cc51d90508c5c6a1585f545917ae933ea7",
-  "size": 75344279,
-  "releaseDate": "2026-12-20T11:43:08Z",
-  "notes": "passcode detect 15s + autopost 今すぐ実行"
+  "version": "0.9.141",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.141",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.141/Xtool-Setup-0.9.141.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.141/Xtool-Setup-0.9.141.exe",
+  "sha512": "cbf2eb42a4929db2a987ff4e45a9f23b3fe22827b4c7e4c31f4deba774ed5611ad38ee8fae7a9a70a94ff8b0887b57d6408849a1a7900288d80d9e8cfeb3b5e1",
+  "size": 75345270,
+  "releaseDate": "2026-12-20T12:06:26Z",
+  "notes": "autopost 停止曜日 UI ボタン化"
 }
