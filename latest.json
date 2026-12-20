@@ -1,10 +1,10 @@
 {
-  "version": "0.9.149",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.149",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.149/Xtool-Setup-0.9.149.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.149/Xtool-Setup-0.9.149.exe",
-  "sha512": "5c9022bb45cf08a139e0bd88bd3b9e3bd54f5cfe4f59140000ff25454cc5cd43a7260e03b94e1c7f5b6fa49f2c68cedc175a44c1ed29b817efa11f62cb9f89f0",
-  "size": 75349955,
-  "releaseDate": "2026-12-20T16:22:27Z",
-  "notes": "DOW全ON移行 + GXレイアウト + 自動承認一括 + DM UI自動化"
+  "version": "0.9.150",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.150",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.150/Xtool-Setup-0.9.150.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.150/Xtool-Setup-0.9.150.exe",
+  "sha512": "68a5c2ff9d0460e381b8d8eb59e94274978dc277af789970cefe145b5421fa8227e668c712faa4789062061c7c3fa2f789ca7fbc84e913c2d090f859ef3c2c65",
+  "size": 75352412,
+  "releaseDate": "2026-12-20T16:45:09Z",
+  "notes": "DM UI module修正 + 承認モーダル刷新 + カード整理"
 }
