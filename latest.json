@@ -1,10 +1,10 @@
 {
-  "version": "0.9.138",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.138",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.138/Xtool-Setup-0.9.138.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.138/Xtool-Setup-0.9.138.exe",
-  "sha512": "cd4338ec09b55c35be463e2f60322422a544a027a4c86af14da06ec4613f036126779c0e849e6482ec72ea150a1655235aa00d80c73b77158d77f84646e3b4a5",
-  "size": 75343812,
-  "releaseDate": "2026-12-20T11:16:53Z",
-  "notes": "グループ作成: 招待リンク保存先修正"
+  "version": "0.9.139",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.139",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.139/Xtool-Setup-0.9.139.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.139/Xtool-Setup-0.9.139.exe",
+  "sha512": "ba957826a793eace8a0c6a7c069391a07ec71d39f069162be67c40080ef030e4a7ce0a664cc4569083f452fe4e58ff22651de520b426afb12acb5c6ee8836647",
+  "size": 75343847,
+  "releaseDate": "2026-12-20T11:29:10Z",
+  "notes": "Anyone can send messages トグル OFF 対応"
 }
