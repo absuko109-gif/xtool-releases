@@ -1,7 +1,10 @@
 {
   "version": "0.9.134",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.134",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.134/Xtool-Setup-0.9.134.exe",
   "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.134/Xtool-Setup-0.9.134.exe",
   "sha512": "d360628ef7e327f597d0bfafc1272a4f8d737148b8bba3dd4a9ceb4044068a90fc5356c6d6b5a1056b7709b40c6fd609ab491d03539eea2e9bfc2552abdf1176",
   "size": 75343596,
-  "releaseDate": "2026-12-20T09:57:15Z"
+  "releaseDate": "2026-12-20T10:05:36Z",
+  "notes": "226 完全対策 + 速度改善: tid init が失敗したら即諦める。retry の warm-up / reset 削除。"
 }
