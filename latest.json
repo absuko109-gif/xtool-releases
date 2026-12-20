@@ -1,10 +1,10 @@
 {
-  "version": "0.9.136",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.136",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.136/Xtool-Setup-0.9.136.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.136/Xtool-Setup-0.9.136.exe",
-  "sha512": "2d30fc02835ec50f15a877c61bbf53dcce5da83fa1e652ad43fb9c5aa7d48abfd23fe7d4b83760bf9e6d589607cbd04aa1710f4f1c9aa57ad86b0ab6521456f6",
-  "size": 75342960,
-  "releaseDate": "2026-12-20T10:46:44Z",
-  "notes": "グループ作成 UI 復活"
+  "version": "0.9.137",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.137",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.137/Xtool-Setup-0.9.137.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.137/Xtool-Setup-0.9.137.exe",
+  "sha512": "a15fa9948eee5a21aba8126747810cc03b25add05d0bddd0b6ffde3d0f2aa13541690ae857f6c4ea2f04af74402a5c224ee0ed2fb80b4c969aca1425213e3f6d",
+  "size": 75343900,
+  "releaseDate": "2026-12-20T10:58:30Z",
+  "notes": "グループ作成: スクショブロック削除 + Permissions ラジオ対応 + 名前→アイコン→保存 順"
 }
