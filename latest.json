@@ -1,10 +1,10 @@
 {
-  "version": "0.9.146",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.146",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.146/Xtool-Setup-0.9.146.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.146/Xtool-Setup-0.9.146.exe",
-  "sha512": "95bac03167e6530c24d41820c026728d053e771b2e0723de207d32a2248b7d91c86f10f04bb295d75b88550909ee949913a03d954085c0ad8477f8db6b1e732f",
-  "size": 75348348,
-  "releaseDate": "2026-12-20T15:59:16Z",
-  "notes": "参加承認ボタン + DM全員許可API + DMリンクコピー"
+  "version": "0.9.149",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.149",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.149/Xtool-Setup-0.9.149.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.149/Xtool-Setup-0.9.149.exe",
+  "sha512": "5c9022bb45cf08a139e0bd88bd3b9e3bd54f5cfe4f59140000ff25454cc5cd43a7260e03b94e1c7f5b6fa49f2c68cedc175a44c1ed29b817efa11f62cb9f89f0",
+  "size": 75349955,
+  "releaseDate": "2026-12-20T16:22:27Z",
+  "notes": "DOW全ON移行 + GXレイアウト + 自動承認一括 + DM UI自動化"
 }
