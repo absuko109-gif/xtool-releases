@@ -1,10 +1,10 @@
 {
-  "version": "0.9.137",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.137",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.137/Xtool-Setup-0.9.137.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.137/Xtool-Setup-0.9.137.exe",
-  "sha512": "a15fa9948eee5a21aba8126747810cc03b25add05d0bddd0b6ffde3d0f2aa13541690ae857f6c4ea2f04af74402a5c224ee0ed2fb80b4c969aca1425213e3f6d",
-  "size": 75343900,
-  "releaseDate": "2026-12-20T10:58:30Z",
-  "notes": "グループ作成: スクショブロック削除 + Permissions ラジオ対応 + 名前→アイコン→保存 順"
+  "version": "0.9.138",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.138",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.138/Xtool-Setup-0.9.138.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.138/Xtool-Setup-0.9.138.exe",
+  "sha512": "cd4338ec09b55c35be463e2f60322422a544a027a4c86af14da06ec4613f036126779c0e849e6482ec72ea150a1655235aa00d80c73b77158d77f84646e3b4a5",
+  "size": 75343812,
+  "releaseDate": "2026-12-20T11:16:53Z",
+  "notes": "グループ作成: 招待リンク保存先修正"
 }
