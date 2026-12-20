@@ -1,6 +1,6 @@
 {
-  "version": "0.9.182",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.182/Xtool-Setup-0.9.182.exe",
-  "sha256": "7d461d9bc295241792171626aef0cf19e007658aaa795b20dc657eb1f5121d4b",
-  "notes": "notify fix + no-pending=success"
+  "version": "0.9.183",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.183/Xtool-Setup-0.9.183.exe",
+  "sha256": "8398f1d062a9bf9ac0e9b81aee41f5dcc32db5a9e9576f08187a21c4e3dd9aa6",
+  "notes": "copy URL only"
 }
