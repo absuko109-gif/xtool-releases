@@ -1,10 +1,10 @@
 {
-  "version": "0.9.150",
-  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.150",
-  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.150/Xtool-Setup-0.9.150.exe",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.150/Xtool-Setup-0.9.150.exe",
-  "sha512": "68a5c2ff9d0460e381b8d8eb59e94274978dc277af789970cefe145b5421fa8227e668c712faa4789062061c7c3fa2f789ca7fbc84e913c2d090f859ef3c2c65",
-  "size": 75352412,
-  "releaseDate": "2026-12-20T16:45:09Z",
-  "notes": "DM UI module修正 + 承認モーダル刷新 + カード整理"
+  "version": "0.9.151",
+  "release_url": "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.151",
+  "download_url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.151/Xtool-Setup-0.9.151.exe",
+  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.151/Xtool-Setup-0.9.151.exe",
+  "sha512": "9515c3718c1cf666224d5f0fc19e648dce1dcd27dcefea0c2ef49f144eca51fd55c08548729da3b2467f7f0994f7044ad08ef1424d911cee00672006ee5b493c",
+  "size": 75353989,
+  "releaseDate": "2026-12-20T16:55:24Z",
+  "notes": "DM finder shadow DOM + 承認 UI 自動化"
 }
