@@ -1,1 +1,6 @@
-{"release_url":"https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.199","version":"0.9.199","size":82829332,"sha256":"c64bda649dc613c514f612f7a0338b923c3af96b93d9e096d88723deb6a8a6c6","download_url":"https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.199/Xtool-Setup-0.9.199.exe","url":"https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.199/Xtool-Setup-0.9.199.exe","notes":"自動承認: 新規垢デフォルト OFF + カウント表記を明確化"}
+{
+    "download_url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.200/Xtool-Setup-0.9.200.exe",
+    "release_url":  "https://github.com/absuko109-gif/xtool-releases/releases/tag/v0.9.200",
+    "url":  "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.200/Xtool-Setup-0.9.200.exe",
+    "version":  "0.9.200"
+}
