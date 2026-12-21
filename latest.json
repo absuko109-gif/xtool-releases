@@ -1,6 +1,1 @@
-{
-  "version": "0.9.183",
-  "url": "https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.183/Xtool-Setup-0.9.183.exe",
-  "sha256": "8398f1d062a9bf9ac0e9b81aee41f5dcc32db5a9e9576f08187a21c4e3dd9aa6",
-  "notes": "copy URL only"
-}
+{"notes":"Discord URL only + avatar fix + group flow close","url":"https://github.com/absuko109-gif/xtool-releases/releases/download/v0.9.184/Xtool-Setup-0.9.184.exe","version":"0.9.184","size":75370105,"sha256":"ad01c234284042a005457348ff0947f3b652176406e58a27de8a3eee85eab088"}
