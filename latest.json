@@ -1,1 +1,13 @@
-{"version":"0.9.234","path":"Xtool-Setup-0.9.234.exe","sha512":"","releaseDate":"2026-12-25T11:09:47.049Z"}
+{
+    "sha512":  null,
+    "path":  "Xtool-Setup-0.9.246.exe",
+    "files":  [
+                  {
+                      "sha512":  null,
+                      "url":  "Xtool-Setup-0.9.246.exe",
+                      "size":  82853316
+                  }
+              ],
+    "version":  "0.9.246",
+    "releaseDate":  "2026-12-29T20:39:02.875Z"
+}
