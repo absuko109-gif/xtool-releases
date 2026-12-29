@@ -1,13 +1,13 @@
 {
-    "sha512":  null,
+    "sha512":  "oCSWy93YiNOJeoiiiL8D91R8DtaI43T++IiFDMKbo+qixK/NBNXaKgYuFk9UxixO4o+yvJPhoBmOtWrZPyTDEA==",
     "path":  "Xtool-Setup-0.9.246.exe",
     "files":  [
                   {
-                      "sha512":  null,
+                      "sha512":  "oCSWy93YiNOJeoiiiL8D91R8DtaI43T++IiFDMKbo+qixK/NBNXaKgYuFk9UxixO4o+yvJPhoBmOtWrZPyTDEA==",
                       "url":  "Xtool-Setup-0.9.246.exe",
                       "size":  82853316
                   }
               ],
     "version":  "0.9.246",
-    "releaseDate":  "2026-12-29T20:39:02.875Z"
+    "releaseDate":  "2026-12-29T20:40:01.890Z"
 }
